@@ -152,7 +152,10 @@ export default function OfficialDetailsModal({
             <img
               src={official.image}
               alt={`${official.name}, ${official.position}`}
-              className="max-h-[38dvh] w-full object-contain md:max-h-[80dvh] md:h-full"
+              draggable={false}
+              onContextMenu={(event) => event.preventDefault()}
+              onDragStart={(event) => event.preventDefault()}
+              className="max-h-[38dvh] w-full object-contain select-none md:max-h-[80dvh] md:h-full"
               style={{ objectPosition: official.objectPosition ?? "center" }}
             />
           </div>

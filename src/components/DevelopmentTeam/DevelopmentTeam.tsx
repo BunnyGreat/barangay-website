@@ -1,10 +1,10 @@
 import { textClassNames, DARK_COLORS } from "../../utils/constants";
 import useDarkMode from "../../hooks/useDarkMode";
-import cashImage from "../../assets/images/developer/cash.jpg";
+import cashImage from "../../assets/images/developer/display/cash.jpg";
 import OfficialCard from "../OfficialsCard/OfficialsCard";
-import enocImage from "../../assets/images/developer/enoc.jpg";
-import johnImage from "../../assets/images/developer/john.jpg";
-import juliusImage from "../../assets/images/developer/juius.jpg";
+import enocImage from "../../assets/images/developer/display/enoc.jpg";
+import johnImage from "../../assets/images/developer/display/john.jpg";
+import juliusImage from "../../assets/images/developer/display/juius.jpg";
 import "./DevelopmentTeam.css";
 
 const developers = [

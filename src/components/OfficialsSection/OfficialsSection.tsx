@@ -5,17 +5,17 @@ import {
   DARK_COLORS,
 } from "../../utils/constants";
 import useDarkMode from "../../hooks/useDarkMode";
-import azarconImage from "../../assets/images/officials/Hon.Azarcon.png";
-import chingImage from "../../assets/images/officials/Hon.Ching.png";
-import gallanosaImage from "../../assets/images/officials/Hon.Gallanosa.png";
-import gonzagaImage from "../../assets/images/officials/Hon.Gonzaga.png";
-import gumarangImage from "../../assets/images/officials/Hon.Gumarang.png";
-import labezImage from "../../assets/images/officials/Hon.Labez.png";
-import masiglaImage from "../../assets/images/officials/Hon.Masigla.png";
-import mauhayImage from "../../assets/images/officials/Hon.Mauhay.png";
-import mitraImage from "../../assets/images/officials/Hon.Mitra.png";
-import apaoImage from "../../assets/images/officials/Apao.png";
-import charlieBoyLabezImage from "../../assets/images/officials/Sir.Labez.png";
+import azarconImage from "../../assets/images/officials/display/Hon.Azarcon.jpg";
+import chingImage from "../../assets/images/officials/display/Hon.Ching.jpg";
+import gallanosaImage from "../../assets/images/officials/display/Hon.Gallanosa.jpg";
+import gonzagaImage from "../../assets/images/officials/display/Hon.Gonzaga.jpg";
+import gumarangImage from "../../assets/images/officials/display/Hon.Gumarang.jpg";
+import labezImage from "../../assets/images/officials/display/Hon.Labez.jpg";
+import masiglaImage from "../../assets/images/officials/display/Hon.Masigla.jpg";
+import mauhayImage from "../../assets/images/officials/display/Hon.Mauhay.jpg";
+import mitraImage from "../../assets/images/officials/display/Hon.Mitra.jpg";
+import apaoImage from "../../assets/images/officials/display/Apao.jpg";
+import charlieBoyLabezImage from "../../assets/images/officials/display/Sir.Labez.jpg";
 import OfficialCard from "../OfficialsCard/OfficialsCard";
 import OfficialDetailsModal, {
   type OfficialDetails,
@@ -158,7 +158,10 @@ export default function OfficialsSection() {
                 <img
                   src={chingImage}
                   alt={`${punongBarangay.name}, ${punongBarangay.position}`}
-                  className="h-[440px] w-full object-cover sm:h-[500px] lg:h-[560px]"
+                  draggable={false}
+                  onContextMenu={(event) => event.preventDefault()}
+                  onDragStart={(event) => event.preventDefault()}
+                  className="h-[440px] w-full object-cover select-none sm:h-[500px] lg:h-[560px]"
                   style={{
                     objectPosition: punongBarangay.objectPosition,
                     backgroundColor: isDark ? DARK_COLORS.surface : "#f3f4f6",
@@ -219,6 +222,7 @@ export default function OfficialsSection() {
               name={official.name}
               objectPosition={official.objectPosition}
               onClick={() => setSelectedOfficial(official)}
+              protectImage
             />
           ))}
         </div>
