@@ -7,6 +7,8 @@ type OfficialCardProps = {
   name: string;
   objectPosition?: string;
   onClick?: () => void;
+  className?: string;
+  protectImage?: boolean;
 };
 
 export default function OfficialCard({
@@ -15,6 +17,8 @@ export default function OfficialCard({
   name,
   objectPosition = "center",
   onClick,
+  className,
+  protectImage = false,
 }: OfficialCardProps) {
   const isDark = useDarkMode();
 
@@ -30,7 +34,14 @@ export default function OfficialCard({
           src={image}
           alt={`${name}, ${position}`}
           loading="lazy"
-          className="h-72 w-full object-cover"
+          draggable={!protectImage}
+          onContextMenu={
+            protectImage ? (event) => event.preventDefault() : undefined
+          }
+          onDragStart={
+            protectImage ? (event) => event.preventDefault() : undefined
+          }
+          className={`h-72 w-full object-cover${protectImage ? " select-none" : ""}`}
           style={{ objectPosition }}
         />
       </div>
@@ -60,7 +71,7 @@ export default function OfficialCard({
 
   return (
     <div
-      className="overflow-hidden rounded-[30px] border shadow-sm transition-colors duration-200"
+      className={`overflow-hidden rounded-[30px] border shadow-sm transition-colors duration-200${className ? ` ${className}` : ""}`}
       style={{
         backgroundColor: isDark ? DARK_COLORS.card : "#ffffff",
         borderColor: isDark ? DARK_COLORS.cardBorder : "#e2e8f0",

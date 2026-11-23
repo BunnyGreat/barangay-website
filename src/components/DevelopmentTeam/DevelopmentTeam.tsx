@@ -1,27 +1,30 @@
 import { textClassNames, DARK_COLORS } from "../../utils/constants";
 import useDarkMode from "../../hooks/useDarkMode";
-import developerImage from "../../assets/images/developer/1.jpg";
+import cashImage from "../../assets/images/developer/cash.jpg";
 import OfficialCard from "../OfficialsCard/OfficialsCard";
-import developerImage2 from "../../assets/images/developer/2.jpg";
+import enocImage from "../../assets/images/developer/enoc.jpg";
+import johnImage from "../../assets/images/developer/john.jpg";
+import juliusImage from "../../assets/images/developer/juius.jpg";
+import "./DevelopmentTeam.css";
 
 const developers = [
   {
-    image: developerImage,
+    image: juliusImage,
     position: "Developer",
     name: "Julius C. Perante",
   },
   {
-    image: developerImage,
+    image: johnImage,
     position: "Developer",
     name: "John Lloyd L. Nadura",
   },
   {
-    image: developerImage2,
+    image: cashImage,
     position: "Developer",
     name: "Cash S. Mabuti",
   },
   {
-    image: developerImage,
+    image: enocImage,
     position: "Developer",
     name: "Enoc P. Bocarile",
   },
@@ -54,6 +57,8 @@ export default function DevelopmentTeam() {
               image={developer.image}
               position={developer.position}
               name={developer.name}
+              className="development-team-card"
+              protectImage
             />
           ))}
         </div>
