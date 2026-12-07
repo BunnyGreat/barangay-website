@@ -7,7 +7,7 @@ export default function ServiceFeatureSection() {
       <div className="mx-auto max-w-7xl">
         <ServiceFeatureCard
           icon={documentsIcon}
-          title="Online service requests are not available here"
+          title="Important service information"
           description="This website does not support online document applications, payments, or request tracking. Contact the barangay office to confirm current requirements and procedures."
           buttonText="Contact the Barangay"
           buttonHref="/contact"

@@ -28,15 +28,13 @@ export default function AboutHero() {
       <div className="relative z-10 px-6 py-28 sm:px-8 lg:px-16">
         <div className="mx-auto max-w-7xl">
           <div className="max-w-2xl">
-            <p className="text-3xl font-semibold uppercase tracking-[0.35em] leading-tight text-white sm:text-2xl">
-              BARANGAY SAN ISIDRO,
-              <br />
-              ABOUT OUR BARANGAY.
-            </p>
+            <h1 className="text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl">
+              About Barangay San Isidro
+            </h1>
 
             <p className="mt-8 text-base leading-8 text-white/90 sm:text-lg">
-              Learn about Barangay San Isidro, its published vision and
-              mission, and the officials serving the community.
+              Explore the barangay&apos;s published Vision and Mission, meet its
+              officials, and view their listed committee assignments.
             </p>
           </div>
         </div>

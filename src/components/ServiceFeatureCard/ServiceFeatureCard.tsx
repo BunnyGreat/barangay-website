@@ -93,14 +93,15 @@ export default function ServiceFeatureCard({
               >
                 <img
                   src={icon}
-                  alt={`${title} icon`}
+                  alt=""
+                  aria-hidden="true"
                   className="h-6 w-6 object-contain"
                 />
               </div>
               <div>
-                <h3 className={titleClass} style={theme.title}>
+                <h2 className={titleClass} style={theme.title}>
                   {title}
-                </h3>
+                </h2>
               </div>
             </div>
 

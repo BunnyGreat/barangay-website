@@ -42,7 +42,7 @@ export default function ServiceCard({
           ...iconWrapperStyle,
         }}
       >
-        <img src={icon} alt={`${title} icon`} className="h-6 w-6" />
+        <img src={icon} alt="" aria-hidden="true" className="h-6 w-6" />
       </div>
 
       <h3

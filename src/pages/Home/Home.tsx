@@ -1,5 +1,6 @@
 import Hero from "../../components/Hero/Hero";
 import ServicesSection from "../../components/ServicesSection/ServicesSection";
+import CommunityProgramsSection from "../../components/CommunityProgramsSection/CommunityProgramsSection";
 import CTA from "../../components/CTA/CTA";
 import Footer from "../../components/Footer/Footer";
 import useDarkMode from "../../hooks/useDarkMode";
@@ -11,6 +12,7 @@ export default function Home() {
     <>
       <Hero />
       <ServicesSection />
+      <CommunityProgramsSection />
 
       <section
         className="px-6 py-12 sm:px-8 sm:py-14 lg:px-12 lg:py-16"

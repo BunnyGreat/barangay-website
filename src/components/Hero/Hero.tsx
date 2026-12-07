@@ -52,9 +52,9 @@ export default function Hero() {
               className="max-w-md text-sm leading-7 transition-colors duration-200 md:text-base md:leading-8"
               style={{ color: isDark ? DARK_COLORS.paragraph : "#4b5563" }}
             >
-              Explore information about barangay leadership and services, find
-              contact details and emergency hotlines, and access the available
-              contact options.
+              Use this website to read the barangay&apos;s Vision and Mission,
+              meet its officials, and find published contact options and
+              emergency hotlines.
             </p>
 
             <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
@@ -66,7 +66,7 @@ export default function Hero() {
                   color: isDark ? "#000814" : "#ffffff",
                 }}
               >
-                Get Started
+                View Services and Information
                 <img
                   src={arrowRightIcon}
                   alt=""
@@ -86,7 +86,7 @@ export default function Hero() {
                     : "transparent",
                 }}
               >
-                Learn More
+                Meet Barangay Leadership
               </Link>
             </div>
           </div>
