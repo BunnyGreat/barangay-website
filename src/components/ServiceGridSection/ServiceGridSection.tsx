@@ -149,6 +149,37 @@ export default function ServiceGridSection() {
           );
         })}
       </div>
+      <div
+        className={`mx-auto mt-6 flex max-w-7xl flex-col items-start gap-4 rounded-2xl border p-5 sm:flex-row sm:items-center sm:justify-between sm:p-6 ${
+          isDark
+            ? "border-slate-700 bg-[#070E1B]"
+            : "border-slate-200 bg-white"
+        }`}
+      >
+        <div>
+          <h2
+            className={`font-semibold ${isDark ? "text-slate-100" : "text-slate-900"}`}
+          >
+            Need help installing or registering?
+          </h2>
+          <p
+            className={`mt-1 text-sm leading-6 ${isDark ? "text-slate-300" : "text-slate-600"}`}
+          >
+            Read the step-by-step guide before installing the APK or creating
+            your account.
+          </p>
+        </div>
+        <Link
+          to="/app-guide"
+          className={`inline-flex min-h-11 flex-none items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#004E9F] ${
+            isDark
+              ? "bg-blue-300 text-slate-950 hover:bg-blue-200"
+              : "bg-[#004E9F] text-white hover:bg-[#003d7c]"
+          }`}
+        >
+          View App Guide
+        </Link>
+      </div>
     </section>
   );
 }

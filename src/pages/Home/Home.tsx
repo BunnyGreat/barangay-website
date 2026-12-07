@@ -19,7 +19,22 @@ export default function Home() {
         }}
       >
         <div className="mx-auto max-w-7xl">
-          <CTA />
+          <CTA
+            title="Get Started with San Isidro eBarangay"
+            description="Download the official Android application and follow our step-by-step guide to install the app, register your account, and access barangay services."
+            actions={[
+              {
+                label: "Download Android App",
+                href: "https://github.com/BunnyGreat/barangay-website/releases/download/v1.0.0/san-isidro-ebarangay.apk",
+                download: "san-isidro-ebarangay.apk",
+              },
+              {
+                label: "View Installation & Registration Guide",
+                to: "/app-guide",
+                variant: "secondary",
+              },
+            ]}
+          />
         </div>
       </section>
 

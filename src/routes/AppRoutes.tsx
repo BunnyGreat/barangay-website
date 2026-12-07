@@ -8,6 +8,7 @@ const Home = lazy(() => import("../pages/Home/Home"));
 const About = lazy(() => import("../pages/About/About"));
 const Services = lazy(() => import("../pages/Services/Services"));
 const Contact = lazy(() => import("../pages/Contact/Contact"));
+const AppGuide = lazy(() => import("../pages/AppGuide/AppGuide"));
 const NotFound = lazy(() => import("../pages/NotFound/NotFound"));
 
 const pageMetadata: Record<string, { title: string; description: string }> = {
@@ -30,6 +31,11 @@ const pageMetadata: Record<string, { title: string; description: string }> = {
     title: "Contact Barangay San Isidro | Hotlines and Inquiries",
     description:
       "View Barangay San Isidro contact information, emergency hotlines, common questions, and the inquiry form.",
+  },
+  "/app-guide": {
+    title: "Android App Download and Registration Guide | Barangay San Isidro",
+    description:
+      "Learn how to download and install San Isidro eBarangay, prepare registration details, verify your email, and understand account review.",
   },
 };
 
@@ -77,6 +83,7 @@ export default function AppRoutes() {
           <Route path="about" element={<About />} />
           <Route path="services" element={<Services />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="app-guide" element={<AppGuide />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>
